@@ -29,5 +29,5 @@
 
    1. 主机IP ip : str
    2. 主机端口 port : int
-   3. 链接回调 onConnected(err,session)
+   3. 链接回调 onConnected(session)
 `Netbus.TcpConnect(ip,port,onConnect)`
