@@ -17,7 +17,7 @@
 
 `Netbus.WebsocketListen(port, onClientConnected);`
 ## Netbus.UdpListen
-* 监听Tcp协议端口,第二参数可以不传
+* 监听Udp协议端口
 * args:
 
    1. 监听端口 port : int
